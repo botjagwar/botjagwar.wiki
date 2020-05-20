@@ -22,7 +22,7 @@ In mid-2011, when exams were over I learned some basic skill on regexes and web 
 In mid-2012, my regex skills were sharp enough to scrape both the English and French Wiktionaries for foreign languages entries. In parallel, inflections for Malagasy words were created resulting in a massive creation of inflections entries for Malagasy, pretty much like Volapuk a year earlier.
 
 ## 2013-2016: Plateau years
-From 2013 to 2015, the information at my disposal, which were 2 huge text containing English-Malagasy and French-Malagasy dictionaries, were used to translate other language into Malagasy, resulting in a boom of translated languages in Malagasy from maybe 8 to 3,000 languages. I also implemented an IRC client connecting to Wikimedia IRC servers to perform translation nearly in real time using edits on the French or the English Wiktionary. The same IRC client also helped implementing a real-time interwiki bot.
+From 2013 to 2015, information I had, which were 2 huge text containing English-Malagasy and French-Malagasy dictionaries, were used to translate other language into Malagasy, resulting in a boom of translated languages in Malagasy from maybe 8 to 3,000 languages. I also implemented an IRC client connecting to Wikimedia IRC servers to perform translation nearly in real time using edits on the French or the English Wiktionary. The same IRC client also helped implementing a real-time interwiki bot.
 
 Also in 2013, [I wrote my story on my blog](https://www.terakasorotany.com/?p=143).
 
@@ -53,6 +53,6 @@ The IRC client interface receives messages from the server each time an edit is 
 
 In 2018 to 2020, code migration from python 2.7 to 3.6 was finished and the main feature was properly test-covered, so I went on to scrape the English Wiktionary for its inflection entries. An additional 2 million entries were created as a result making the Malagasy Wiktionary from to 4 to 6 million entries.
 
-# 2020: Front-end
+## 2020: Front-end
 
 In 2020 due to Covid-19 pandemic and the lockdown that ensued, I was determined to create a front-end to manage the massive amount of data gathered from other websites. That's how [botjagwar-frontend](https://github.com/radomd92/botjagwar-frontend) was created.
