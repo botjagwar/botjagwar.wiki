@@ -24,7 +24,7 @@ In mid-2012, my regex skills were sharp enough to scrape both the English and Fr
 ## 2013-2016: Plateau years
 From 2013 to 2015, the information at my disposal, which were 2 huge text containing English-Malagasy and French-Malagasy dictionaries, were used to translate other language into Malagasy, resulting in a boom of translated languages in Malagasy from maybe 8 to 3,000 languages. I also implemented an IRC client connecting to Wikimedia IRC servers to perform translation nearly in real time in regards to the French or the English Wiktionaries. The same IRC client also helped implementing a real-time interwiki bot.
 
-From 2015 to 2018, there were no major functional changes to `botjagwar`, due to the code size (5,000 lines total) that was more and more difficult to handle mentally due to the following elements:
+From 2015 to 2018, there were no major functional changes to `botjagwar`, due to the code size (5,000 lines total). Furthermore it was more and more difficult to handle it all mentally due to the following elements:
 - Lack of adequate tools (Up until 2014, I was still using Python IDLE, and was using PyDev from 2014-2015 then Pycharm, never looked back since);
 - Non-use of version control (Me in 2014: "Git? Never heard of that Pokemon")
 - Lack of unit testing (I obviously did some code testing but not as systematic as a unit test as we know it)
