@@ -51,7 +51,7 @@ The dictionary module (`dictionary_service`) was going to be a REST interface wh
 The translation module (`entry_translator`) was going to be a REST interface whose role is to interact with the dictionary module. Upon a REST request, it fetches a page, parses it and performs translation with the help of the dictionary module.
 The IRC client interface receives messages from the server each time an edit is made and call the translation module to do its job.
 
-In 2018 to 2020, code migration from python 2.7 to 3.6 was finished and the main feature was properly test-covered, so I went on to scrape the English Wiktionary for its inflection entries. An additional 2 million entries were created as a result making the Malagasy Wiktionary from to 4 to 6 million entries.
+In 2018 to 2020, code migration from python 2.7 to 3.6 was finished and the main feature was properly test-covered, so I went on to scrape the English Wiktionary for its inflection entries. An additional 2 million entries were created as a result making the Malagasy Wiktionary jump from to 4 to 6 million entries.
 
 ## 2020: Front-end
 
