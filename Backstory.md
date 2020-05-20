@@ -22,17 +22,25 @@ In mid-2011, when exams were over I learned some basic skill on regexes and web 
 In mid-2012, my regex skills were sharp enough to scrape both the English and French Wiktionaries for foreign languages entries. In parallel, inflections for Malagasy words were created resulting in a massive creation of inflections entries for Malagasy, pretty much like Volapuk a year earlier.
 
 ## 2013-2016: Plateau years
-From 2013 to 2015, the information at my disposal, which were 2 huge text containing English-Malagasy and French-Malagasy dictionaries, were used to translate other language into Malagasy, resulting in a boom of translated languages in Malagasy from maybe 8 to 3,000 languages. I also implemented an IRC client connecting to Wikimedia IRC servers to perform translation nearly in real time in regards to the French or the English Wiktionaries. The same IRC client also helped implementing a real-time interwiki bot.
+From 2013 to 2015, the information at my disposal, which were 2 huge text containing English-Malagasy and French-Malagasy dictionaries, were used to translate other language into Malagasy, resulting in a boom of translated languages in Malagasy from maybe 8 to 3,000 languages. I also implemented an IRC client connecting to Wikimedia IRC servers to perform translation nearly in real time using edits on the French or the English Wiktionary. The same IRC client also helped implementing a real-time interwiki bot.
+
+Also in 2013, [I wrote my story on my blog](https://www.terakasorotany.com/?p=143).
 
 From 2015 to 2018, there were no major functional changes to `botjagwar`, due to the code size (5,000 lines total). Furthermore it was more and more difficult to handle it all mentally due to the following elements:
-- Lack of adequate tools (Up until 2014, I was still using Python IDLE, and was using PyDev from 2014-2015 then Pycharm, never looked back since);
+- Lack of adequate tools: 
+  - Up until 2014, I was still using Python IDLE, which was Notepad but with fancy colours for syntax and a button to run the file currently open. 
+  - Later, I was using PyDev from 2014-2015 then PyCharm, never looked back since
+  - Debugging tools were out of my reach.
 - Non-use of version control (Me in 2014: "Git? Never heard of that Pokemon")
 - Lack of unit testing (I obviously did some code testing but not as systematic as a unit test as we know it)
 - Fear of breaking already-working features. 
 - Also before 2015, the Pywikibot framework was not working for Python 3.x (first attempt to write a bot was in 2009 and failed miserably with syntax errors popping up in frameworks code), only to learn 1 year later that the Pywikibot framework only worked for Python **2.x**. Who knew?) 
-- Self-satisfaction: I created a bot that works and translates obscure languages into Malagasy working 24/7. What more do you want me to create?
+- Self-satisfaction: 
+  - I created a bot that works and translates obscure languages into Malagasy working 24/7. 
+  - What more do you want me to create?
+  - I can handle things my way!
  
-## 2016 - current: Refactorings, scaling, front-end
+## 2016 - 2019 : Refactorings
 In November 2016, I made my entry on the job market.
 
 In April 2017, I made my first commit on the `botjagwar` repository as it currently exists.
@@ -40,9 +48,11 @@ In April 2017, I made my first commit on the `botjagwar` repository as it curren
 In 2018 I had decided to split the translation module into 3 components: IRC client, translation module and dictionary module. Also, unit-test them and make them easily deployable on platform. For the trivia, properly configuring `botjagwar` on a computer took me **days**, now it takes minutes, and downloading dependencies takes a huge part of those minutes.
 
 The dictionary module (`dictionary_service`) was going to be a REST interface whose backend would be a database (MySQL? PostgreSQL? SQLite? I don't care). It stores words.
-The translation module (entry_translator) was going to be a REST interface whose role is to interact with the dictionary module. Upon a REST request, it fetches a page, parses it and performs translation with the help of the dictionary module.
+The translation module (`entry_translator`) was going to be a REST interface whose role is to interact with the dictionary module. Upon a REST request, it fetches a page, parses it and performs translation with the help of the dictionary module.
 The IRC client interface receives messages from the server each time an edit is made and call the translation module to do its job.
 
 In 2018 to 2020, code migration from python 2.7 to 3.6 was finished and the main feature was properly test-covered, so I went on to scrape the English Wiktionary for its inflection entries. An additional 2 million entries were created as a result making the Malagasy Wiktionary from to 4 to 6 million entries.
+
+# 2020: Front-end
 
 In 2020 due to Covid-19 pandemic and the lockdown that ensued, I was determined to create a front-end to manage the massive amount of data gathered from other websites. That's how [botjagwar-frontend](https://github.com/radomd92/botjagwar-frontend) was created.
