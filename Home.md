@@ -52,4 +52,11 @@ This steps does not require you to set up the front-end.
 Database schema should initialise automatically given correct credentials and rights.
 To populate your database with actual entries from either the French or the English Wiktionary, you need to download the latest Wiktionary dump, decompress the XML file contained therein and provide that file in [import_wiktionary](https://github.com/radomd92/botjagwar/blob/dev/import_wiktionary.py). 
 
+#### Example for English Wiktionary import
+- Ensure dictionary_service.py is running and serving port 8001.
+- Download the most recent English Wiktionary XML compressed dump at [http://dumps.wikimedia.org/enwiktionary](http://dumps.wikimedia.org/enwiktionary)
+- Decompress that dump to some path
+- In [import_wiktionary](https://github.com/radomd92/botjagwar/blob/dev/import_wiktionary.py), provide the absolute path to the decompressed XML file
+- Run `python3 import_dictionary.py`
+- Wait for completion 
 Import should take some time. For the benchmark, importing the English Wiktionary takes approximately 2 days to complete.
