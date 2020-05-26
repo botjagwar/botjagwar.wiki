@@ -17,12 +17,13 @@ This could in theory work for any database. Here the PostgreSQL step is detailed
 - Set up your RDBMS with a `botjagwar` database
 - Set up the credentials to connect `botjagwar` database, with enough space. 20 GB are recommended if you plan to import the English and French and Malagasy Wiktionaries which parsers are currently implemented.
 
-
-## Checking if it works 
-
-### Linux 
+## Installing
+### Linux
 - Clone the git repository at [https://github.com/radomd92/botjagwar.git](https://github.com/radomd92/botjagwar.git)
 - Go to the repository created and perform `make install`
+
+## Checking if it works 
+### Linux 
 - Check if `/opt/botjagwar` exists
 
 PostgreSQL database should serve on 5432 if you have left the defaults.
