@@ -41,3 +41,15 @@ Once you are done setting the database, change `/opt/botjagwar/conf/config.ini`:
 The frontend stack consists of [nginx](https://www.nginx.com/) HTTP server together with [PostgREST](https://github.com/PostgREST) (generic API endpoints for _any_ Postgres database). Please check out the projects' pages for more details.
 
 For frontend configuration, check directly on [frontend repository](https://github.com/radomd92/botjagwar-frontend)
+
+## Initialising your database
+
+### Importing existing data
+This steps does not require you to set up the front-end.
+
+- Run backend script `dictionary_service`, which should serve on 8001
+
+Database schema should initialise automatically given correct credentials and rights.
+To populate your database with actual entries from either the French or the English Wiktionary, you need to download the latest Wiktionary dump, decompress the XML file contained therein and provide that file in [import_wiktionary](https://github.com/radomd92/botjagwar/blob/dev/import_wiktionary.py). 
+
+Import should take some time. For the benchmark, importing the English Wiktionary takes approximately 2 days to complete.
