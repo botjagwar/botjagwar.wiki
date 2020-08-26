@@ -15,7 +15,7 @@ This could in theory work for any database. Here the PostgreSQL step is detailed
 - [Install PostgreSQL](https://www.postgresql.org/docs/9.3/tutorial-install.html) ([Ubuntu](https://www.digitalocean.com/community/tutorials/how-to-install-and-use-postgresql-on-ubuntu-18-04)) ([Debian](https://linuxize.com/post/how-to-install-postgresql-on-debian-9/)) ([Fedora](https://computingforgeeks.com/how-to-install-postgresql-on-fedora/))
 
 - Set up your RDBMS with a `botjagwar` database
-- Set up the credentials to connect `botjagwar` database, with enough space. 20 GB are recommended if you plan to import the English and French and Malagasy Wiktionaries which parsers are currently implemented.
+- Set up the credentials to connect `botjagwar` database, with enough space. 20 GB are recommended if you plan to import the English and French and Malagasy Wiktionaries for which parsers are currently implemented.
 
 ## Installing
 ### Linux
@@ -61,3 +61,12 @@ To populate your database with actual entries from either the French or the Engl
 - Run `python3 import_dictionary.py`
 - Wait for completion 
 Import should take some time. For the benchmark, importing the English Wiktionary takes approximately 2 days to complete.
+
+## Handle your services with `supervisor`
+
+The steps below are to be done manually at the moment.
+- Install supervisor: `apt-get install supervisor`
+- Copy the contents of the `supervisor-botjagwar.conf` inside the file `/etc/supervisor/supervisord.conf`
+- Have the instance reload the configuration. This will restart all services handled by supervisor.
+
+Please not that the configuration also includes the configuration for the frontend. It you haven't deployed it, it is fine as it won't keep the other services from running.
