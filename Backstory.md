@@ -33,15 +33,15 @@ From 2015 to 2018, there were no major functional changes to `botjagwar`, due to
   - Debugging tools were out of my reach.
 - Non-use of version control (Me in 2014: "Git? Never heard of that Pokemon")
 - Lack of unit testing (I obviously did some code testing but not as systematic as a unit test as we know it)
-- Fear of breaking already-working features. 
+- Fear of breaking already-working features. Working data was initially two flat files. Then I transitioned to using MySQL as a database, used raw. No ORM. Data handling at that moment was messy at best leading to frequent encoding errors. 
 - Also before 2015, the Pywikibot framework was not working for Python 3.x (first attempt to write a bot was in 2009 and failed miserably with syntax errors popping up in frameworks code), only to learn 1 year later that the Pywikibot framework only worked for Python **2.x**. Who knew?) 
 - Self-satisfaction: 
   - I created a bot that works and translates obscure languages into Malagasy working 24/7. 
   - What more do you want me to create?
   - I can handle things my way!
  
-## 2016 - 2019 : Refactorings
-In November 2016, I made my entry on the job market.
+## 2016-2019 : Refactorings
+In November 2016, I made my entry on the job market, and was introduced by peers to new, cool technologies which made my life a bit easier afterwards regarding software maintenance.
 
 In April 2017, I made my first commit on the `botjagwar` repository as it currently exists.
 
@@ -56,3 +56,4 @@ In 2018 to 2020, code migration from python 2.7 to 3.6 was finished and the main
 ## 2020: Front-end
 
 In 2020 due to Covid-19 pandemic and the lockdown that ensued, I was determined to create a front-end to manage the massive amount of data gathered from other websites. That's how [botjagwar-frontend](https://github.com/radomd92/botjagwar-frontend) was created.
+
