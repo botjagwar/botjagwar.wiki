@@ -57,3 +57,8 @@ In 2018 to 2020, code migration from python 2.7 to 3.6 was finished and the main
 
 In 2020 due to Covid-19 pandemic and the lockdown that ensued, I was determined to create a front-end to manage the massive amount of data gathered from other websites. That's how [botjagwar-frontend](https://github.com/radomd92/botjagwar-frontend) was created.
 
+
+## 2020: Do-over
+
+Eventually, the sheer number of automatically created entries and their quality created some turmoil among the Wiktionary community and some of them have teamed together to file a [request for comments](https://meta.wikimedia.org/wiki/Talk:Requests_for_comment/Large-scale_errors_at_Malagasy_Wiktionary) which has seen the deletion of over 4.8 million of the automatically created entries. Maybe I'll stop here at the moment, but hopefully the adventure will still continue. 
+
